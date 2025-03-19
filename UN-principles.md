@@ -1,5 +1,3 @@
-### The UN Open Source Principles
-
 1. Open by default: Making Open Source the standard approach for projects
 2. Contribute back: Encouraging active participation in the Open Source ecosystem
 3. Secure by design: Making security a priority in all software projects
