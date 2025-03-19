@@ -44,4 +44,6 @@ Ten aanzien van de uitzonderingsgronden van de Woo rond broncode zijn de volgend
 
 * Het onthullen van de details van de infrastructuur kan eveneens de uitzonderingsgronden van de Woo raken, namelijk de beveiliging van personen en bedrijven en het voorkomen van sabotage. Vertrouwen op de geslotenheid van de code is echter geen betrouwbare securitymethode. Open software kan net zo veilig of onveilig zijn als gesloten code.
 
-* Als een van de uitzonderingsgronden van toepassing is, zal dat deel van de code ‘weggelakt’ moeten worden. Bijvoorbeeld door de coderegels te vervangen door een willekeurig teken of defaultwaarden en een commentaar/annotatie op te nemen met daarin de motivatie waarom dat deel van de code is weggelakt.
+* Als een van de uitzonderingsgronden van toepassing is, zal dat deel van de code ‘weggelakt’ moeten worden. Bijvoorbeeld door de coderegels te vervangen door een willekeurig teken of defaultwaarden en een commentaar/annotatie op te nemen met daarin de motivatie waarom dat deel van de code is weggelakt.`
+
+# [Lijst van Logius voorzieningen die onder de 'tenzij' uitzondering vallen](https://logius-prd.confluence.odc-noord.nl/pages/viewpage.action?pageId=273722270)
