@@ -1,4 +1,4 @@
-# Wat is Logius?
+### Wat is Logius?
 
 * [Logius website](logius.nl)
 * [DigiD website](Digid.nl)
