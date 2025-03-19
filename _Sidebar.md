@@ -1,4 +1,5 @@
 ## Inhoudsopgave
+* [Home](Home)
 * [Beleid](Beleid)
 * [Hoe verder?](Hoe-verder)
 * [Publicaties](Publicaties)
