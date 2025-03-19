@@ -11,3 +11,5 @@
 * [Pleio-community open source](https://opensource.pleio.nl/)
 
 * [Factsheet Open source security](https://www.ncsc.nl/documenten/factsheets/2022/december/12/factsheet-open-source-security) (NCSC, mei 2023)
+
+# TODO: aanvullen met de tabel en eventueel contactgegevens
