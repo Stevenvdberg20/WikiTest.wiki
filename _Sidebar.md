@@ -1,4 +1,4 @@
-Dit is een custom sidebar waarin je eventueel wat snelkoppelingen kan zetten om te navigeren.
+# Wat is Logius?
 
 * [Logius website](logius.nl)
 * [DigiD website](Digid.nl)
