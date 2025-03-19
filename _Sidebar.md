@@ -3,7 +3,7 @@
 * [Beleid](Beleid)
 * [Hoe verder?](Hoe-verder)
 * [Publicaties](Publicaties)
-* [Meer informatie](Meer-info)
+* [Meer informatie](Meer-informatie)
 * [Open, tenzij](Open-tenzij)
 * [Open Source varianten](Varianten)
 * [UN Principles](Un-principles)
