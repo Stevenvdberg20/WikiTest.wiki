@@ -1,5 +1,3 @@
-### Overige relevante informatie
-
 * Uit [Jaarplan 2025](https://logius-prd.confluence.odc-noord.nl/pages/viewpage.action?pageId=337448696): "Vertrouwen in de overheid: wij werken open en transparant. We werken ernaartoe om volledig opensource te gaan werken, zodat mensen op elk moment kunnen controleren hoe onze diensten werken".
 
 * [Nota staatssecretaris over stand van zaken Woo-traject](https://github.com/Stevenvdberg20/WikiTest/wiki/Meer-info#) (goedgekeurd 4 december 2022)
